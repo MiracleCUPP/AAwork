@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тарабрина Алина — Репетитор по математике</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">А. Тарабрина</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#help">Помощь</a></li>
+    <li><a href="#lessons">Занятия</a></li>
+    <li><a href="#price">Стоимость</a></li>
+    <li><a href="#reviews">Отзывы</a></li>
+    <li><a href="https://t.me/midnightsun041" target="_blank" class="nav-cta">Записаться</a></li>
+  </ul>
+  <div class="burger" id="burger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-tag reveal">Репетитор · Математика</div>
+        <h1 class="hero-name reveal reveal-d1">
+          Тарабрина<br><em>Алина Альбертовна</em>
+        </h1>
+        <p class="hero-role reveal reveal-d2">Репетитор по математике</p>
+        <p class="hero-sub reveal reveal-d3">
+          Объясняю математику простым языком и помогаю добиться результата.
+        </p>
+        <div class="hero-btns reveal reveal-d4">
+          <a href="https://t.me/midnightsun041" target="_blank" class="btn-primary">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Записаться в Telegram
+          </a>
+          <button class="btn-ghost" onclick="openModal('about')">
+            Подробнее обо мне
+          </button>
+        </div>
+      </div>
+      <div class="hero-photo reveal reveal-d2">
+        <div class="photo-wrap">
+          <img src="images/photo.jpg" alt="Тарабрина Алина" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WITH WHAT I HELP -->
+<section id="help">
+  <div class="container">
+    <p class="sec-label reveal">Направления</p>
+    <h2 class="sec-title reveal reveal-d1">С чем я <em>помогаю</em></h2>
+    <div class="divider reveal reveal-d2"></div>
+
+    <div class="help-grid">
+      <div class="help-card reveal reveal-d1">
+        <div class="help-card-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="white" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="help-card-title">Успеваемость</div>
+        <div class="help-card-sub">Повышаю оценки и устраняю пробелы в знаниях. Работаем системно.</div>
+      </div>
+      <div class="help-card reveal reveal-d2">
+        <div class="help-card-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" stroke="white" stroke-width="1.8"/><path d="M8 2v4M16 2v4M3 10h18" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="help-card-title">Контрольные</div>
+        <div class="help-card-sub">Готовлю к важным проверочным и диагностическим работам.</div>
+      </div>
+      <div class="help-card reveal reveal-d3">
+        <div class="help-card-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="help-card-title">ВПР / МЦКО</div>
+        <div class="help-card-sub">Разбираем формат заданий, отрабатываем типичные ошибки.</div>
+      </div>
+      <div class="help-card reveal reveal-d4">
+        <div class="help-card-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 15l-3-9 3 2 3-2-3 9z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="white" stroke-width="1.8"/></svg>
+        </div>
+        <div class="help-card-title">ОГЭ</div>
+        <div class="help-card-sub">Полная подготовка к экзамену: теория, практика и стратегия.</div>
+      </div>
+    </div>
+
+    <div class="help-more reveal">
+      <button class="btn-ghost" onclick="openModal('helpdetail')" style="margin-top:1.5rem">Подробнее о программах →</button>
+    </div>
+  </div>
+</section>
+
+<!-- HOW LESSONS GO -->
+<section id="lessons">
+  <div class="container">
+    <p class="sec-label reveal">Формат работы</p>
+    <h2 class="sec-title reveal reveal-d1">Как проходят <em>занятия</em></h2>
+    <div class="divider reveal reveal-d2"></div>
+
+    <div class="lessons-grid">
+      <div class="lesson-item reveal">
+        <div class="lesson-num">01</div>
+        <div class="lesson-content">
+          <h3>Онлайн-формат</h3>
+          <p>Занятия проходят по видеосвязи с использованием интерактивной онлайн-доски — удобно и эффективно, как будто рядом.</p>
+        </div>
+      </div>
+      <div class="lesson-item reveal reveal-d1">
+        <div class="lesson-num">02</div>
+        <div class="lesson-content">
+          <h3>Живой диалог</h3>
+          <p>Никаких скучных лекций. Объясняю, задаю вопросы, нахожу ваш темп.</p>
+        </div>
+      </div>
+      <div class="lesson-item reveal reveal-d2">
+        <div class="lesson-num">03</div>
+        <div class="lesson-content">
+          <h3>Домашние задания</h3>
+          <p>Закрепляем пройденное практикой. Проверяю и разбираю каждое ДЗ.</p>
+        </div>
+      </div>
+      <div class="lesson-item reveal reveal-d3">
+        <div class="lesson-num">04</div>
+        <div class="lesson-content">
+          <h3>Разбор ошибок</h3>
+          <p>Анализируем каждую ошибку, понимаем причину, устраняем на корню.</p>
+        </div>
+      </div>
+      <div class="lesson-item reveal reveal-d4">
+        <div class="lesson-num">05</div>
+        <div class="lesson-content">
+          <h3>Индивидуальный подход</h3>
+          <p>Для каждого ученика — свой план, свой темп, своя траектория роста.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results">
+  <div class="container">
+    <p class="sec-label reveal">Результаты</p>
+    <h2 class="sec-title reveal reveal-d1">Цифры, <em>которые говорят</em></h2>
+    <div class="divider reveal reveal-d2"></div>
+    <div class="results-grid">
+      <div class="result-card reveal reveal-d1">
+        <div class="result-num">4<span>+</span></div>
+        <div class="result-label">средний результат<br>учеников</div>
+      </div>
+      <div class="result-card reveal reveal-d2">
+        <div class="result-num">4<span>+</span></div>
+        <div class="result-label">средний балл<br>на ОГЭ</div>
+      </div>
+      <div class="result-card reveal reveal-d3">
+        <div class="result-num"><span>+</span>1</div>
+        <div class="result-label">балл к оценке<br>в среднем</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price">
+  <div class="container">
+    <p class="sec-label reveal">Стоимость</p>
+    <h2 class="sec-title reveal reveal-d1">Прозрачное <em>ценообразование</em></h2>
+    <div class="divider reveal reveal-d2"></div>
+
+    <div class="tabs reveal">
+      <button class="tab active" onclick="switchTab('t1', this)">5–9 класс</button>
+      <button class="tab" onclick="switchTab('t2', this)">ОГЭ индив.</button>
+      <button class="tab" onclick="switchTab('t3', this)">ОГЭ группа</button>
+    </div>
+
+    <div id="t1" class="tab-panel active">
+      <div class="price-card reveal">
+        <div class="price-amount">от 1 200 <sub>₽</sub></div>
+        <div class="price-unit">за академический час</div>
+        <ul class="price-features">
+          <li>Индивидуальный план обучения</li>
+          <li>Онлайн-занятия с доской</li>
+          <li>Домашние задания с проверкой</li>
+          <li>Разбор ошибок и прогресс</li>
+        </ul>
+        <button class="btn-ghost" onclick="openModal('abonements')">Смотреть абонементы →</button>
+      </div>
+    </div>
+
+    <div id="t2" class="tab-panel">
+      <div class="price-card reveal">
+        <div class="price-amount">от 1 800 <sub>₽</sub></div>
+        <div class="price-unit">за академический час</div>
+        <ul class="price-features">
+          <li>Полная подготовка к ОГЭ</li>
+          <li>Персональная программа</li>
+          <li>Разбор вариантов</li>
+          <li>Стратегия сдачи экзамена</li>
+        </ul>
+        <button class="btn-ghost" onclick="openModal('abonements')">Смотреть абонементы →</button>
+      </div>
+    </div>
+
+    <div id="t3" class="tab-panel">
+      <div class="price-card reveal">
+        <div class="price-amount">от 1 000 <sub>₽</sub></div>
+        <div class="price-unit">за академический час</div>
+        <ul class="price-features">
+          <li>Занятия в мини-группах</li>
+          <li>Атмосфера совместной работы</li>
+          <li>Общие разборы заданий</li>
+          <li>Выгодная стоимость</li>
+        </ul>
+        <button class="btn-ghost" onclick="openModal('abonements')">Смотреть абонементы →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <p class="sec-label reveal">Отзывы</p>
+    <h2 class="sec-title reveal reveal-d1">Что говорят <em>родители</em></h2>
+    <div class="divider reveal reveal-d2"></div>
+    <div class="reviews-grid">
+
+      <div class="review-card reveal reveal-d1">
+        <div class="review-header">
+          <div class="review-author">Елена</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <div class="review-meta">10 марта 2026 · Алгебра</div>
+        <p class="review-text">Хочу поблагодарить Алину за помощь моему сыну в изучении алгебры, геометрии. Она очень ответственная, находит индивидуальный подход, умеет объяснить сложные вещи так, что всё оказывается простым и понятным. Рекомендую Алину всем, кто ищет качественного и ответственного преподавателя.</p>
+      </div>
+
+      <div class="review-card reveal reveal-d2">
+        <div class="review-header">
+          <div class="review-author">Олеся</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <div class="review-meta">4 марта 2026 · Геометрия</div>
+        <p class="review-text">Приятный в общении человек. Алина подтянула знания ребенка на отлично. Спасибо за работу.</p>
+      </div>
+
+      <div class="review-card reveal reveal-d3">
+        <div class="review-header">
+          <div class="review-author">Наталья</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <div class="review-meta">22 января 2026 · Алгебра</div>
+        <p class="review-text">Алина Альбертовна помогла дочери подтянуть алгебру, геометрию и вероятность и статистику в 7 классе. Занятия проходят в позитивном ключе, Алина всегда готова помочь и объяснить "математические непоятности" доступным языком.</p>
+      </div>
+
+      <div class="review-card reveal reveal-d1">
+        <div class="review-header">
+          <div class="review-author">Юлия</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <div class="review-meta">21 мая 2025 · Геометрия</div>
+        <p class="review-text">С Алиной занимаются два моих ребёнка. 5 и 7 класс. Нравится обоим. Это главное. Готовились к МЦКО. С одним ребёнком по математике — результат 5, с другим по геометрии — тоже 5.</p>
+      </div>
+
+      <div class="review-card reveal reveal-d2">
+        <div class="review-header">
+          <div class="review-author">Александра</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <div class="review-meta">21 мая 2025 · Геометрия</div>
+        <p class="review-text">Алина отличный педагог. Мою дочь в 8 классе по алгебре и геометрии вытянула с троек на четверки. Дочка занималась с удовольствием. Спасибо большое.</p>
+      </div>
+
+      <div class="review-card reveal reveal-d3">
+        <div class="review-header">
+          <div class="review-author">Юлия</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <div class="review-meta">8 ноября 2024 · Математика</div>
+        <p class="review-text">По рекомендации обратилась к репетитору Алине Альбертовне, так как у дочери в классе подруга у не неё уже занимается и есть хорошие результаты. Дочь начала заниматься месяц назад, поднялась успеваемость, за контрольные 4-5. Отличный подход к ребенку, всё тщательно объясняет, отвечает на все вопросы. Спасибо огромное Алине Альбертовне за такой подход и отличные оценки у дочки!</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <p class="sec-label reveal">Запись</p>
+    <h2 class="sec-title reveal reveal-d1">Начнём вместе<br><em>прямо сейчас</em></h2>
+    <div class="divider reveal reveal-d2"></div>
+
+    <div class="contact-steps reveal reveal-d2">
+      <div class="contact-step"><div class="step-dot"></div>Определим уровень</div>
+      <div class="contact-step"><div class="step-dot"></div>Поставим цель</div>
+      <div class="contact-step"><div class="step-dot"></div>Составим план</div>
+    </div>
+
+    <a href="https://t.me/midnightsun041" target="_blank" class="tg-btn reveal reveal-d3">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Написать в Telegram
+    </a>
+  </div>
+</section>
+
+<!-- CHANNEL -->
+<section id="channel">
+  <div class="container" style="display:flex;justify-content:center">
+    <div class="channel-card reveal">
+      <div class="channel-icon">
+        <svg width="26" height="26" fill="none" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="channel-text">
+        <h3>Telegram-канал</h3>
+        <p>Скоро появится канал с полезными материалами и разбором заданий по математике.</p>
+      </div>
+      <div class="soon-badge">Скоро</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MODALS ═══ -->
+
+<!-- About -->
+<div class="modal-overlay" id="modal-about" onclick="closeOnOverlay(event, 'about')">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('about')">✕</button>
+    <div class="modal-title">Обо мне</div>
+    <div class="modal-divider"></div>
+    <div class="modal-text">
+      <p>Мне 22 года. Помогаю ученикам понять математику и перестать её бояться.</p>
+      <p>Я убеждена, что математика даётся каждому — просто нужно найти правильный подход и объяснить понятным языком.</p>
+      <p>Для каждого ученика я создаю индивидуальный план обучения и отслеживаю прогресс от занятия к занятию. Моя цель — не просто «натаскать» на задачи, а по-настоящему объяснить, чтобы математика стала понятной.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Help detail -->
+<div class="modal-overlay" id="modal-helpdetail" onclick="closeOnOverlay(event, 'helpdetail')">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('helpdetail')">✕</button>
+    <div class="modal-title">Программы подготовки</div>
+    <div class="modal-divider"></div>
+    <div class="modal-text">
+      <p><strong>Повышение успеваемости:</strong> Разбираем темы, которые не были поняты в школе. Восполняем пробелы, строим понимание с нуля — системно и без спешки.</p>
+      <p><strong>Подготовка к контрольным:</strong> Перед важной работой прорабатываем все типы заданий, повторяем теорию и закрепляем практикой.</p>
+      <p><strong>ВПР и МЦКО:</strong> Изучаем структуру проверочной работы, разбираем типичные задания и формируем стратегию выполнения.</p>
+      <p><strong>ОГЭ:</strong> Комплексная подготовка: теория, практика, разбор вариантов, стратегия экзамена. Работаем до уверенного результата.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Abonements -->
+<div class="modal-overlay" id="modal-abonements" onclick="closeOnOverlay(event, 'abonements')">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('abonements')">✕</button>
+    <div class="modal-title">Абонементы</div>
+    <div class="modal-divider"></div>
+
+    <div class="abonement-section">
+      <div class="ab-title">5–9 класс</div>
+      <div class="ab-rows">
+        <div class="ab-row">
+          <span class="ab-row-count">4 занятия</span>
+          <span class="ab-row-price">5 200 ₽</span>
+        </div>
+        <div class="ab-row">
+          <span class="ab-row-count">8 занятий</span>
+          <span class="ab-row-price">10 400 ₽</span>
+        </div>
+        <div class="ab-row">
+          <span class="ab-row-count">12 занятий</span>
+          <span class="ab-row-price">15 600 ₽</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="abonement-section">
+      <div class="ab-title">ОГЭ — группа</div>
+      <div class="ab-rows">
+        <div class="ab-row">
+          <span class="ab-row-count">4 занятия</span>
+          <span class="ab-row-price">4 000 ₽</span>
+        </div>
+        <div class="ab-row">
+          <span class="ab-row-count">8 занятий</span>
+          <span class="ab-row-price">8 000 ₽</span>
+        </div>
+        <div class="ab-row">
+          <span class="ab-row-count">12 занятий</span>
+          <span class="ab-row-price">12 000 ₽</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="abonement-section">
+      <div class="ab-title">ОГЭ — индивидуально</div>
+      <div class="ab-rows">
+        <div class="ab-row">
+          <span class="ab-row-count">4 занятия</span>
+          <span class="ab-row-price">7 200 ₽</span>
+        </div>
+        <div class="ab-row">
+          <span class="ab-row-count">8 занятий</span>
+          <span class="ab-row-price">14 400 ₽</span>
+        </div>
+        <div class="ab-row">
+          <span class="ab-row-count">12 занятий</span>
+          <span class="ab-row-price">21 600 ₽</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:2rem">
+      <a href="https://t.me/midnightsun041" target="_blank" class="btn-primary" style="width:100%;justify-content:center">
+        Записаться в Telegram
+      </a>
+    </div>
+  </div>
+</div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
